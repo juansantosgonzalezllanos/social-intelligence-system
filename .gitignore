@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data: everything under data/ is local, except the committed preview
+data/*
+!data/sample/
+
+# Pipeline outputs
+outputs/
+
+# Test caches
+.pytest_cache/
+_test_output/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# API data and keys (never in the repo, also if they land outside data/)
+key.txt
+*.watermark.json
+engage_conversations_master.csv
+engage_export_*.csv
+
+# Local Claude Code settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
